@@ -1,0 +1,12 @@
+CORRUPÇÃO - mod Fabric para Minecraft 26.3
+
+Compilar:
+1. Instale o JDK 25.
+2. Extraia o zip e abra um terminal dentro da pasta corrupcao.
+3. Windows: .\gradlew.bat build     Linux/Mac: ./gradlew build
+   (precisa de internet; a primeira vez demora)
+4. O mod estará em build/libs/corrupcao-1.0.0.jar (não use o "-sources").
+
+Instalar: Fabric Loader 0.20.1+ para 26.3, e coloque na pasta mods o jar e o Fabric API.
+
+Se der erro, copie a mensagem completa e mande para o Claude.

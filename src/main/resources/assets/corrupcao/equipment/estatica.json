@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "corrupcao:estatica"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "corrupcao:estatica"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "corrupcao:estatica"
+      }
+    ]
+  }
+}
