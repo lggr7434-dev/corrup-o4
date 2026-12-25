@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:stone",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:pedra_corrompida",
+    "count": 1
+  }
+}

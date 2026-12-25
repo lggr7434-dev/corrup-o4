@@ -1,0 +1,20 @@
+{
+  "values": [
+    "corrupcao:pedra_corrompida",
+    "corrupcao:sem_textura",
+    "corrupcao:erro_critico",
+    "corrupcao:bloco_branco",
+    "corrupcao:bloco_void",
+    "corrupcao:corrompido_cobblestone",
+    "corrupcao:corrompido_deepslate",
+    "corrupcao:corrompido_andesite",
+    "corrupcao:corrompido_granite",
+    "corrupcao:corrompido_diorite",
+    "corrupcao:corrompido_bricks",
+    "corrupcao:corrompido_stone_bricks",
+    "corrupcao:corrompido_sandstone",
+    "corrupcao:corrompido_terracotta",
+    "corrupcao:corrompido_coal_ore",
+    "corrupcao:corrompido_iron_ore"
+  ]
+}

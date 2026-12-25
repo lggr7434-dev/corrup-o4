@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:golden_apple",
+    "corrupcao:fragmento_backup"
+  ],
+  "result": {
+    "id": "corrupcao:vacina",
+    "count": 1
+  }
+}

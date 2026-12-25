@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:item_nulo",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "corrupcao:dado_corrompido",
+    "minecraft:paper",
+    "minecraft:redstone_block"
+  ],
+  "result": {
+    "id": "corrupcao:arquivo_infectado",
+    "count": 1
+  }
+}

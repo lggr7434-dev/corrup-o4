@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "e",
+    "e",
+    "n"
+  ],
+  "key": {
+    "e": "corrupcao:erro_critico",
+    "n": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "corrupcao:espada_corrompida",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 10,
+        "minecraft:fire_aspect": 5,
+        "minecraft:looting": 10,
+        "minecraft:sweeping_edge": 5,
+        "minecraft:knockback": 2
+      }
+    }
+  }
+}

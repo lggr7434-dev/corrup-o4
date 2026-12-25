@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "m m",
+    "m m"
+  ],
+  "key": {
+    "m": "corrupcao:bloco_void"
+  },
+  "result": {
+    "id": "corrupcao:boots_void",
+    "count": 1
+  }
+}

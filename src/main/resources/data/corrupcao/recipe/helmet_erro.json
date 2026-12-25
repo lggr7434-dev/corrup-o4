@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "mmm",
+    "m m"
+  ],
+  "key": {
+    "m": "corrupcao:erro_critico"
+  },
+  "result": {
+    "id": "corrupcao:helmet_erro",
+    "count": 1
+  }
+}

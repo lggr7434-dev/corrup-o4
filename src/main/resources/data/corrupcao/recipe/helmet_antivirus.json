@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_helmet",
+    "minecraft:emerald",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:helmet_antivirus",
+    "count": 1
+  }
+}

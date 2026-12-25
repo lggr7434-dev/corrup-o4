@@ -1,0 +1,12 @@
+{
+  "values": [
+    "corrupcao:grama_corrompida_1",
+    "corrupcao:grama_corrompida_2",
+    "corrupcao:grama_corrompida_3",
+    "corrupcao:estatica",
+    "corrupcao:corrompido_dirt",
+    "corrupcao:corrompido_sand",
+    "corrupcao:corrompido_gravel",
+    "corrupcao:corrompido_snow_block"
+  ]
+}

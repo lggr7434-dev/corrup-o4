@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "mmm",
+    "m m"
+  ],
+  "key": {
+    "m": "corrupcao:estatica"
+  },
+  "result": {
+    "id": "corrupcao:helmet_estatica",
+    "count": 1
+  }
+}

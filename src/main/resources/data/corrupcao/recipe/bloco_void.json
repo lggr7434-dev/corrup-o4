@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:obsidian",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:bloco_void",
+    "count": 1
+  }
+}

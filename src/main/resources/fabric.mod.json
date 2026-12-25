@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "corrupcao",
+  "version": "${version}",
+  "name": "Corrupção",
+  "description": "Blocos e itens de um servidor se corrompendo.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.corrupcao.Corrupcao"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

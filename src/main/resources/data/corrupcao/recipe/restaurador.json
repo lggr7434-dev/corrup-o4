@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "corrupcao:fragmento_backup",
+    "corrupcao:fragmento_backup",
+    "corrupcao:fragmento_backup",
+    "minecraft:compass",
+    "minecraft:diamond"
+  ],
+  "result": {
+    "id": "corrupcao:restaurador",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "e",
+    "s"
+  ],
+  "key": {
+    "e": "corrupcao:erro_critico",
+    "s": "minecraft:stick"
+  },
+  "result": {
+    "id": "corrupcao:clava_corrompida",
+    "count": 1
+  }
+}

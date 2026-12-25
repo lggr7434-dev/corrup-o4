@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:dirt",
+    "minecraft:stone",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:chunk_quebrado",
+    "count": 1
+  }
+}

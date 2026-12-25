@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "m m",
+    "m m"
+  ],
+  "key": {
+    "m": "corrupcao:estatica"
+  },
+  "result": {
+    "id": "corrupcao:boots_estatica",
+    "count": 1
+  }
+}

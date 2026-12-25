@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:log_servidor",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:black_wool",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:vazio",
+    "count": 1
+  }
+}

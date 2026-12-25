@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "m m",
+    "mmm",
+    "mmm"
+  ],
+  "key": {
+    "m": "corrupcao:bloco_void"
+  },
+  "result": {
+    "id": "corrupcao:chestplate_void",
+    "count": 1
+  }
+}

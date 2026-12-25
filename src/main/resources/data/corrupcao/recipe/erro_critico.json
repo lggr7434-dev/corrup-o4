@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "corrupcao:dado_corrompido",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "corrupcao:erro_critico",
+    "count": 1
+  }
+}

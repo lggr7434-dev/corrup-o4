@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:redstone",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:pacote_perdido",
+    "count": 1
+  }
+}

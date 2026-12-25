@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "corrupcao:grama_corrompida_1",
+    "corrupcao:dado_corrompido"
+  ],
+  "result": {
+    "id": "corrupcao:grama_corrompida_2",
+    "count": 1
+  }
+}

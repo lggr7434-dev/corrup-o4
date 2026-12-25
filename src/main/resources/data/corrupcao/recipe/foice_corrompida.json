@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "dd",
+    " s",
+    " s"
+  ],
+  "key": {
+    "d": "corrupcao:dado_corrompido",
+    "s": "minecraft:stick"
+  },
+  "result": {
+    "id": "corrupcao:foice_corrompida",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "dd",
+    "dd"
+  ],
+  "key": {
+    "d": "corrupcao:dado_corrompido"
+  },
+  "result": {
+    "id": "corrupcao:sem_textura",
+    "count": 4
+  }
+}
